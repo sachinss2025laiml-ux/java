@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploaded resumes (except sample placeholder if tracked)
+backend/uploads/*.pdf
+!backend/uploads/sample-resume.pdf
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
